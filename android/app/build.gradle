@@ -50,3 +50,7 @@ dependencies {
 
 // Apply the Firebase Google Services plugin at the bottom.
 apply plugin: 'com.google.gms.google-services'
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
